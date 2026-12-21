@@ -1,0 +1,27 @@
+{
+  "name": "MGL | KAP 5-Systems Ultimate Cockpit v18",
+  "short_name": "KAP 5-Sys",
+  "description": "غرفة عمليات الـ 5 أنظمة المتكاملة — 2,475 صنف + جدول العمالة 31-يوم + الخريطة الحرارية + تقارير A4 + رسوم BI أوفلاين",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#0284c7",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
